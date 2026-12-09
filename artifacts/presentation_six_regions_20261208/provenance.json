@@ -1,0 +1,174 @@
+{
+  "engine": "CPU MuJoCo, original training scene and exported actor",
+  "ball_input": "simulation truth",
+  "randomization": false,
+  "checkpoint": "2026-11-17_11-28-20_source_k1_upstream_like_cont/model_12000.pt",
+  "startup_hold_steps": 5,
+  "selection": "successful highlights, not a random evaluation sample",
+  "criterion": "robot contact, no goal with ball-radius margin, resolved ball outcome, max tilt <30 deg, root >.35 m; unblocked counterfactual scores",
+  "shots": [
+    {
+      "region": 0,
+      "seed": 1005,
+      "robot_contact": true,
+      "goal": false,
+      "max_tilt": 9.945063348886565,
+      "min_root_z": 0.5055327134178237,
+      "crossed": false,
+      "crossing": null,
+      "contact_time": 0.9100000000000007,
+      "ball_final": [
+        2.654844962619877,
+        3.1716249499805484,
+        0.09949706415081581
+      ],
+      "ball_vfinal": [
+        0.9002453452136151,
+        0.9483664257938633,
+        7.561251997551498e-05
+      ],
+      "target": [
+        0.0,
+        0.2984389662742615,
+        0.5480451583862305
+      ],
+      "verified_save": true
+    },
+    {
+      "region": 1,
+      "seed": 11002,
+      "robot_contact": true,
+      "goal": false,
+      "max_tilt": 10.449867818579078,
+      "min_root_z": 0.4870084696346906,
+      "crossed": false,
+      "crossing": null,
+      "contact_time": 0.8700000000000007,
+      "ball_final": [
+        1.2072284354796785,
+        -1.0601241044275673,
+        0.09999844519986695
+      ],
+      "ball_vfinal": [
+        0.2309146747994961,
+        -0.12025138222842222,
+        0.005203026848035123
+      ],
+      "target": [
+        0.0,
+        -0.540141224861145,
+        0.6733999252319336
+      ],
+      "verified_save": true
+    },
+    {
+      "region": 2,
+      "seed": 21004,
+      "robot_contact": true,
+      "goal": false,
+      "max_tilt": 10.985469291554786,
+      "min_root_z": 0.4875738671443538,
+      "crossed": false,
+      "crossing": null,
+      "contact_time": 0.9800000000000008,
+      "ball_final": [
+        3.583190830410095,
+        0.030460828788469424,
+        0.09957990583629928
+      ],
+      "ball_vfinal": [
+        1.2012921070604783,
+        -0.19415304492208924,
+        0.010339150414504436
+      ],
+      "target": [
+        0.0,
+        0.5667682886123657,
+        0.9914517998695374
+      ],
+      "verified_save": true
+    },
+    {
+      "region": 3,
+      "seed": 31020,
+      "robot_contact": true,
+      "goal": false,
+      "max_tilt": 14.69184194392266,
+      "min_root_z": 0.45187258064136704,
+      "crossed": false,
+      "crossing": null,
+      "contact_time": 0.9250000000000007,
+      "ball_final": [
+        1.4739624414616246,
+        1.9003424836763398,
+        0.09949668612790813
+      ],
+      "ball_vfinal": [
+        0.3827221280816656,
+        0.7072687682901276,
+        -0.008258958166584446
+      ],
+      "target": [
+        0.0,
+        -0.5064876079559326,
+        1.0039517879486084
+      ],
+      "verified_save": true
+    },
+    {
+      "region": 4,
+      "seed": 41001,
+      "robot_contact": true,
+      "goal": false,
+      "max_tilt": 18.61192853169385,
+      "min_root_z": 0.3526137791690189,
+      "crossed": false,
+      "crossing": null,
+      "contact_time": 0.8300000000000006,
+      "ball_final": [
+        1.100550557730619,
+        -0.4481058336848058,
+        0.09978843744645582
+      ],
+      "ball_vfinal": [
+        0.3504817064098189,
+        -0.1949547370110777,
+        -0.045525775341112566
+      ],
+      "target": [
+        0.0,
+        0.28204822540283203,
+        0.19749273359775543
+      ],
+      "verified_save": true
+    },
+    {
+      "region": 5,
+      "seed": 51001,
+      "robot_contact": true,
+      "goal": false,
+      "max_tilt": 17.336874652544427,
+      "min_root_z": 0.45342396670843677,
+      "crossed": false,
+      "crossing": null,
+      "contact_time": 0.7900000000000006,
+      "ball_final": [
+        1.0778680305606456,
+        -2.62954862015385,
+        0.09963187457759995
+      ],
+      "ball_vfinal": [
+        0.3150699442676042,
+        -0.6644013173925996,
+        -0.03131257377117217
+      ],
+      "target": [
+        0.0,
+        -0.4969393014907837,
+        0.17458447813987732
+      ],
+      "verified_save": true
+    }
+  ],
+  "visual_change": "Original six region colors restored; net removed; successful trajectories unchanged"
+}

@@ -1,0 +1,7 @@
+# Extra packages for demo assembly and YOLO/export tools; install after uv sync --frozen.
+# torch, mujoco and numpy are supplied by the project's uv.lock.
+pillow==12.2.0
+ultralytics==8.4.215
+onnx==1.21.0
+# Optional report rebuilding (requires separately installed Times New Roman fonts).
+reportlab>=4,<5

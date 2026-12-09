@@ -1,3 +1,5 @@
+> **Final demo and checkpoints:** see [DEMO_REPRODUCTION.md](DEMO_REPRODUCTION.md) for included models, video, report, and rebuild commands.
+
 <img src="./assets/banner.webp" alt="Project banner">
 
 # booster_mjlab

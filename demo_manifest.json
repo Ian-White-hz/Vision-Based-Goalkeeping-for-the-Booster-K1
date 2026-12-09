@@ -1,0 +1,1179 @@
+{
+  "format_version": 1,
+  "base_commit": "1ee3383",
+  "description": "Immutable archived demo inputs and code. Fresh simulation may change trajectories/provenance. Generated outputs are excluded.",
+  "files": {
+    "artifacts/final_report/build_demo.py": {
+      "bytes": 3418,
+      "sha256": "0d5651488276e88728e7ec903c16b07e936204e71aaa46665cf0b5b7c4e5a36b"
+    },
+    "artifacts/goalkeeper_k1/serial/lefthand.pkl": {
+      "bytes": 14538,
+      "sha256": "3ac07ea0387ec2ba08e381b0e9adfa8ff44858c61588b1995fdedf5c7c2de687"
+    },
+    "artifacts/goalkeeper_k1/serial/leftjump.pkl": {
+      "bytes": 29734,
+      "sha256": "715562e7f07bbe13b6c7db4858417843b45fc37f46c24713a75256e4004fdf24"
+    },
+    "artifacts/goalkeeper_k1/serial/leftstep.pkl": {
+      "bytes": 22774,
+      "sha256": "a9c816a0de37ccf345dc9f227aaf5daf5d603107ba3483931d93b70709288022"
+    },
+    "artifacts/goalkeeper_k1/serial/righthand.pkl": {
+      "bytes": 28806,
+      "sha256": "a86f5334806d18ed31d21ea5ccbe6e6056c87fda3b8954ee98240935af39fd99"
+    },
+    "artifacts/goalkeeper_k1/serial/rightjump.pkl": {
+      "bytes": 23470,
+      "sha256": "1560e95bcdb8d7ed38262e8d2ac2a34ba71a41a3eca0f10b48c7b7f02ea3e75b"
+    },
+    "artifacts/goalkeeper_k1/serial/rightstep.pkl": {
+      "bytes": 23122,
+      "sha256": "e7628439aaa62899fd3e6ffe901d182b52ef9e8d6a30ffcab37f8fe3bf414554"
+    },
+    "artifacts/goalkeeper_k1/serial_flatfoot/flat_foot_report.json": {
+      "bytes": 5281,
+      "sha256": "6142ec8a930c72e2486f3231672d5982c35e1637e4d6b3c5f550d7f2da7464c7"
+    },
+    "artifacts/goalkeeper_k1/serial_flatfoot/lefthand.pkl": {
+      "bytes": 14538,
+      "sha256": "b433a3eb1591d9e86d48e66644b56597f1b545d6acb392e55dbf8177d5cb2fc8"
+    },
+    "artifacts/goalkeeper_k1/serial_flatfoot/leftjump.pkl": {
+      "bytes": 29734,
+      "sha256": "ded5fc44962581b54f6a5bea31bcfa65775b4dab889bce4370bed8d9237264fc"
+    },
+    "artifacts/goalkeeper_k1/serial_flatfoot/leftstep.pkl": {
+      "bytes": 22774,
+      "sha256": "28405ed37649aa044cee154f4ff1c28f40ca620042da508b139a821ce8b0d50b"
+    },
+    "artifacts/goalkeeper_k1/serial_flatfoot/righthand.pkl": {
+      "bytes": 28806,
+      "sha256": "bade9ebf0e57f7810bec660427cefbbfb4d2766888b192c557e698aa6524a0dc"
+    },
+    "artifacts/goalkeeper_k1/serial_flatfoot/rightjump.pkl": {
+      "bytes": 23470,
+      "sha256": "857296b33dc1f92350042108dff88ff545fa003bf6fc686c46e7c07ede15821e"
+    },
+    "artifacts/goalkeeper_k1/serial_flatfoot/rightstep.pkl": {
+      "bytes": 23122,
+      "sha256": "6bed60609e1ce1b22cc75fc1bdfa9346ecf73d4d6282388b0ed706d981398a49"
+    },
+    "artifacts/poster/3bb73c249af6d929452717bd3abfa2f7.mp4": {
+      "bytes": 157468,
+      "sha256": "cc1c73c90093ed1790de0ba67dd77068a285f7c714f2146f4477cc50856e2e8c"
+    },
+    "artifacts/poster/pipeline.png": {
+      "bytes": 166935,
+      "sha256": "b4ece180028be506f7000cfd814a102fcb06d5032296aa074026c48ed6c6716a"
+    },
+    "artifacts/presentation_failures_20261208/failure_region_0.npz": {
+      "bytes": 217275,
+      "sha256": "bc6490beeeb2bc68ebcad9923450cd7b32423554193a8d31e0263bc0fac00fb1"
+    },
+    "artifacts/presentation_failures_20261208/failure_region_1.npz": {
+      "bytes": 216461,
+      "sha256": "8ec953203c9664df907cc77518ad8d0f72cdc462941bb5ba2f2161e04a6c68d4"
+    },
+    "artifacts/presentation_failures_20261208/failure_region_2.npz": {
+      "bytes": 217070,
+      "sha256": "007574e34de1fdbc62e3d67f60c630e7e7aca0a984f27f6e6e9a7d3e17c6e1de"
+    },
+    "artifacts/presentation_failures_20261208/failure_region_3.npz": {
+      "bytes": 216413,
+      "sha256": "1a9d5d93d9ac7bd4ff124b3459ae124122526d0f107964708fee0888e12a2c19"
+    },
+    "artifacts/presentation_failures_20261208/failure_region_4.npz": {
+      "bytes": 216479,
+      "sha256": "fc3e5e6d3ea9a4a498cf54beadc5572221891c088e946f0c8e516a35d03a7bae"
+    },
+    "artifacts/presentation_failures_20261208/failure_region_5.npz": {
+      "bytes": 216432,
+      "sha256": "812f9b460f1816a46ce9d9035756c62c8042c85d07036b190f0f62813b383dfa"
+    },
+    "artifacts/presentation_failures_20261208/provenance.json": {
+      "bytes": 4541,
+      "sha256": "cf7f0fe6c0889b2e34166a756f922aa801a4983fcc94246c8c427760c2385ed3"
+    },
+    "artifacts/presentation_failures_20261208/record_failures.py": {
+      "bytes": 9187,
+      "sha256": "683d4dcacedd9efde93d56b68cb23a3b77c1b9aff789fadae75508c5c546092f"
+    },
+    "artifacts/presentation_failures_20261208/search_audit.json": {
+      "bytes": 8000,
+      "sha256": "17d8bdcc6dc3735ddec24616c3816f4fbaaa39c732acaaad5d22d95acf083dcd"
+    },
+    "artifacts/presentation_six_regions_20261208/provenance.json": {
+      "bytes": 4359,
+      "sha256": "f14e0a20003469b54d72b2de3b52f7af8d2d091290a57294b21d2c461e908fbd"
+    },
+    "artifacts/presentation_six_regions_20261208/render_six_regions.py": {
+      "bytes": 6622,
+      "sha256": "bf5a3165b5adcf9e7f63ca448608dbcf4dd3fd8ed16d3c93d94b51413dbf8b3f"
+    },
+    "artifacts/presentation_success_20261208/provenance.json": {
+      "bytes": 4253,
+      "sha256": "d85191a569346cc2114aa55b8e83800ea0f13c2cd9c21d02f817357c08e23dec"
+    },
+    "artifacts/presentation_success_20261208/record_success.py": {
+      "bytes": 11075,
+      "sha256": "8cc217a3aee25a80c5ff9d846d671eb3f3dde317553a294cf00054dde3d8bd73"
+    },
+    "artifacts/presentation_success_20261208/search_audit.json": {
+      "bytes": 24307,
+      "sha256": "9ea4251662d02f6afcbe8146b7bf831fbf42f2036e40d7847f97e96125fb3df6"
+    },
+    "artifacts/presentation_success_20261208/selected_region_0.npz": {
+      "bytes": 216524,
+      "sha256": "5f6e95d25bc913f9b706756a605bd6a24d2b8213b69a49be2d57ec196c861c9d"
+    },
+    "artifacts/presentation_success_20261208/selected_region_1.npz": {
+      "bytes": 214220,
+      "sha256": "2cef350669c5e6ea4f55e0d41dc10eab850946c210300e45842c12c6d0d9d83c"
+    },
+    "artifacts/presentation_success_20261208/selected_region_2.npz": {
+      "bytes": 216844,
+      "sha256": "cf743f067c2cba7229331c8bcddb5a38469fb6a5243d6c0fc2e1af4b89fc11b2"
+    },
+    "artifacts/presentation_success_20261208/selected_region_3.npz": {
+      "bytes": 216568,
+      "sha256": "32b7b6e8f2e449558e32bf85ae4809b8ffafa78bf8db4e238b4404bd93f64f4d"
+    },
+    "artifacts/presentation_success_20261208/selected_region_4.npz": {
+      "bytes": 217401,
+      "sha256": "b670d2f46377cec7a77f165996ba272dbe098a8958ef8b638cdac81af79d9eef"
+    },
+    "artifacts/presentation_success_20261208/selected_region_5.npz": {
+      "bytes": 211008,
+      "sha256": "38fbfcab54ab9776cd2766cfc8592622c7a6e0db966b9ec22c53b59fab276c8e"
+    },
+    "deploy/goalkeeper/models/k1_goalkeeper.onnx": {
+      "bytes": 2244937,
+      "sha256": "2fbf264c72dc740e99595b50c452157619d3f0b33130b1f20c3c562c5674e4e7"
+    },
+    "deploy/goalkeeper/models/k1_goalkeeper.pt": {
+      "bytes": 2266497,
+      "sha256": "d14745f59a7896704703515920d91ec373c3e3dca92033698b33e8e043d3060e"
+    },
+    "logs/rsl_rl/k1_goalkeeper_source/2026-11-16_15-50-14_source_k1_upstream_like/model_6000.pt": {
+      "bytes": 20889776,
+      "sha256": "2486f51aea008bd5802a2929cb4d4abac6c7156d4a5b74b770abbce4bce8b933"
+    },
+    "logs/rsl_rl/k1_goalkeeper_source/2026-11-16_15-50-14_source_k1_upstream_like/params/agent.yaml": {
+      "bytes": 1483,
+      "sha256": "2d3fc4aa2c77d4a5595b034208c24007e2eb878b57c6a0ecc3df22b066b05fdc"
+    },
+    "logs/rsl_rl/k1_goalkeeper_source/2026-11-16_15-50-14_source_k1_upstream_like/params/env.yaml": {
+      "bytes": 27817,
+      "sha256": "6fad408bb010392cf778f3af6754e979786851c88cc6ecb8bdf987adea305a45"
+    },
+    "logs/rsl_rl/k1_goalkeeper_source/2026-11-17_11-28-20_source_k1_upstream_like_cont/model_12000.pt": {
+      "bytes": 20890901,
+      "sha256": "29e1ed85c7d12985bfd1ae98c5a0dd03390bbc657544e7fd43a6d71694277e5d"
+    },
+    "logs/rsl_rl/k1_goalkeeper_source/2026-11-17_11-28-20_source_k1_upstream_like_cont/params/agent.yaml": {
+      "bytes": 1530,
+      "sha256": "3913294861a8f72c71e567abbf5b39252172d54766f4922bb2c2ec9e6315121f"
+    },
+    "logs/rsl_rl/k1_goalkeeper_source/2026-11-17_11-28-20_source_k1_upstream_like_cont/params/env.yaml": {
+      "bytes": 27817,
+      "sha256": "6fad408bb010392cf778f3af6754e979786851c88cc6ecb8bdf987adea305a45"
+    },
+    "logs/rsl_rl/k1_goalkeeper_source/2026-11-17_21-48-09_source_k1_20k/model_12400.pt": {
+      "bytes": 20890901,
+      "sha256": "ceeea1dd433cfcd12053e775fee6a546f91b816df7e8da2ee9c9cdaff6fb0738"
+    },
+    "logs/rsl_rl/k1_goalkeeper_source/2026-11-17_21-48-09_source_k1_20k/params/agent.yaml": {
+      "bytes": 1521,
+      "sha256": "38aec8b89e11b06a62bfc591f95474ff578e221a08d4aaace9dfd41ac901e50b"
+    },
+    "logs/rsl_rl/k1_goalkeeper_source/2026-11-17_21-48-09_source_k1_20k/params/env.yaml": {
+      "bytes": 27817,
+      "sha256": "6fad408bb010392cf778f3af6754e979786851c88cc6ecb8bdf987adea305a45"
+    },
+    "logs/rsl_rl/k1_goalkeeper_source/2026-11-20_10-09-13_source_k1_vision_ft/model_15000.pt": {
+      "bytes": 20890901,
+      "sha256": "4585251a6050743f3d61ba28b69c0101ee9d3dd507c02b0200e8db9bad1d1c2d"
+    },
+    "logs/rsl_rl/k1_goalkeeper_source/2026-11-20_10-09-13_source_k1_vision_ft/params/agent.yaml": {
+      "bytes": 1527,
+      "sha256": "17149c53c6e97b13ed1a20aab6464a1a24e22011f4d233c4812eadba97dae3b8"
+    },
+    "logs/rsl_rl/k1_goalkeeper_source/2026-11-20_10-09-13_source_k1_vision_ft/params/env.yaml": {
+      "bytes": 27841,
+      "sha256": "442ff46dfcdce9a11267729b6f53b9314a28c8039e412db4025b85314d4c31bf"
+    },
+    "logs/rsl_rl/k1_goalkeeper_source/2026-11-22_16-35-56_source_k1_highreach/eval_reach.txt": {
+      "bytes": 6640,
+      "sha256": "8e311295a01ac2b1525b8c2db788764487e353e7754cfb1cae31565ba325d169"
+    },
+    "logs/rsl_rl/k1_goalkeeper_source/2026-11-22_16-35-56_source_k1_highreach/model_15000.pt": {
+      "bytes": 20890901,
+      "sha256": "a1464caf29bc50f0ded00f7b0a77a5014796abce3ba3ca4bb61381f016db0bce"
+    },
+    "logs/rsl_rl/k1_goalkeeper_source/2026-11-22_16-35-56_source_k1_highreach/params/agent.yaml": {
+      "bytes": 1527,
+      "sha256": "d5fc747f895508b53cf2c9cf16e5d748dab3d02eb44b85d9efdff2ca6f0e843e"
+    },
+    "logs/rsl_rl/k1_goalkeeper_source/2026-11-22_16-35-56_source_k1_highreach/params/env.yaml": {
+      "bytes": 27918,
+      "sha256": "aafd8325817ecd8ecba7b5987f7593a75ff5f6893f6ef788732f89836c43554a"
+    },
+    "logs/yolo_ball/k1_head/args.yaml": {
+      "bytes": 1790,
+      "sha256": "c218a457b947858ba0fb64bee03d4bb4719a0901258e943b50a31849f549115d"
+    },
+    "logs/yolo_ball/k1_head/results.csv": {
+      "bytes": 16369,
+      "sha256": "5a8681191fcfacce6b74f747debd0f79478789fe36b83bd2d4626a77d6f09965"
+    },
+    "logs/yolo_ball/k1_head/val_batch0_pred.jpg": {
+      "bytes": 347905,
+      "sha256": "ef744d896543de29bc1845db08b66d5e2240391e1e1f5fc8561fa0fdaf5731dd"
+    },
+    "logs/yolo_ball/k1_head/weights/best.pt": {
+      "bytes": 5497754,
+      "sha256": "596518efc064c79bca21630a6cf51f099a1fe601fbcf8c5bb313ef296fbde74b"
+    },
+    "pyproject.toml": {
+      "bytes": 1284,
+      "sha256": "91df37ebf3c2ab37c7f663ddbd8c508e47937ce998a4e023f797977ddadcfb61"
+    },
+    "requirements-demo.txt": {
+      "bytes": 304,
+      "sha256": "1462db5ea5bd7c9a88e602a9c918fc9fbbefc46e07a5b8493ce8e02f42c5422d"
+    },
+    "scripts/reproduce_demo.py": {
+      "bytes": 6281,
+      "sha256": "85159eaa9ce447893116bb4f693bc55703f3a04b9b61c32b58c8f5833e6c7a7d"
+    },
+    "src/booster_mjlab/__init__.py": {
+      "bytes": 165,
+      "sha256": "86c3059e45de8b1ff5b101897bb775e3c5f466d71b9f2bb377fa710a7a3357b1"
+    },
+    "src/booster_mjlab/amp/__init__.py": {
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "src/booster_mjlab/amp/algorithms/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "src/booster_mjlab/amp/algorithms/amp_ppo.py": {
+      "bytes": 19471,
+      "sha256": "57a3ef435ccd4852cd14acecf52a46c9616ace79bc39c4a724941793f9924442"
+    },
+    "src/booster_mjlab/amp/algorithms/categorical_amp.py": {
+      "bytes": 4541,
+      "sha256": "cdb8f159a03b4cc0d65713b31ca84868ee3135b7b0b0509362f1245c56940879"
+    },
+    "src/booster_mjlab/amp/algorithms/categorical_ppo.py": {
+      "bytes": 13933,
+      "sha256": "d5b7a096cb00258757674fc3ed653397240cb9df5e29d01bc42077a5d1b89a50"
+    },
+    "src/booster_mjlab/amp/config.py": {
+      "bytes": 1210,
+      "sha256": "948ad8451c6cf4b1d5169d9896b6148d1b67bea9299f7cfa4b8b71051e34f7c8"
+    },
+    "src/booster_mjlab/amp/curriculums.py": {
+      "bytes": 1388,
+      "sha256": "92d9bd101af96d2c8deb5227852076ad4237915c66a6e90a9e76abf22ed2394e"
+    },
+    "src/booster_mjlab/amp/modules/__init__.py": {
+      "bytes": 185,
+      "sha256": "3ea50121efaea723de0b32780ecc67e00f6022e6305330289a95832dcec89662"
+    },
+    "src/booster_mjlab/amp/modules/amp.py": {
+      "bytes": 17530,
+      "sha256": "dbe000e4305397b9e3438b910267784144e186b4e6fc6dbce2e8bc58484d50e9"
+    },
+    "src/booster_mjlab/amp/modules/categorical_collector.py": {
+      "bytes": 2092,
+      "sha256": "ff8c0f275ffa4eb2eebdf7b17c5074e45637e8c2e40d1d8462d6f86c8081a79a"
+    },
+    "src/booster_mjlab/amp/modules/categorical_discriminator.py": {
+      "bytes": 5920,
+      "sha256": "53cba6ce8aab3cb3031fb2a501870a773d188c06c5c34025eaaf85a35771a04e"
+    },
+    "src/booster_mjlab/amp/modules/categorical_replay.py": {
+      "bytes": 2468,
+      "sha256": "12f8f629a7c1812964bb888074591fd8ec3ead2af3b23d66bca7e4d93b2623f1"
+    },
+    "src/booster_mjlab/amp/modules/discriminator.py": {
+      "bytes": 9829,
+      "sha256": "7475b2b5745cf20666e509aeaa7f3896d87b6fb882420eb7dcd620924cea113a"
+    },
+    "src/booster_mjlab/amp/modules/goalkeeper_normalizer.py": {
+      "bytes": 2116,
+      "sha256": "af029dacdae3375cb04a557a83f9a7769f7c0980abb8c8222824d2471128c2fb"
+    },
+    "src/booster_mjlab/amp/modules/history.py": {
+      "bytes": 3632,
+      "sha256": "e58eda3b915d9e1e9d8db1c20c110b6175639acd6f33ac0d9e53565a63ef21f0"
+    },
+    "src/booster_mjlab/amp/modules/losses.py": {
+      "bytes": 6258,
+      "sha256": "5e3bed23771b6456639c45c3b85b54e862996f38f0cac519167ca5d70a075264"
+    },
+    "src/booster_mjlab/amp/runners/__init__.py": {
+      "bytes": 336,
+      "sha256": "416a1494bdb92fe8b2c3f0aebcb1bbff26ce4da66cf36e5d5eccf758d6142b70"
+    },
+    "src/booster_mjlab/amp/runners/amp_on_policy_runner.py": {
+      "bytes": 8415,
+      "sha256": "3b2b3b6fd764c15f197e0e4d688535c6156711e072b4c7efeb23a248b4b0bf7b"
+    },
+    "src/booster_mjlab/amp/runners/amp_support.py": {
+      "bytes": 5243,
+      "sha256": "c877f6257e4b78f4597e526e10dfc3aca35f07831a179d20eacae8cbf7156470"
+    },
+    "src/booster_mjlab/amp/runners/categorical_iteration.py": {
+      "bytes": 2444,
+      "sha256": "f3ff8992b76d03815dffe4b03d0e5aa413df9bbffbedc176acf05bc93b46b390"
+    },
+    "src/booster_mjlab/amp/runners/categorical_on_policy_runner.py": {
+      "bytes": 18448,
+      "sha256": "cec4c96ee40ab78d0ac4ee0e9ad21ea6b6c2b26da99e41a22eee77641c89260f"
+    },
+    "src/booster_mjlab/amp/runners/categorical_runner_cfg.py": {
+      "bytes": 2398,
+      "sha256": "9588278674a7b7bd4a93d1b00fb645f43eeef041858e0b6f8259384d89f03a1d"
+    },
+    "src/booster_mjlab/amp/runners/categorical_step.py": {
+      "bytes": 1674,
+      "sha256": "570e1b2cb97158487b4a40121e509669d2766de120e38222690a9b40155527b5"
+    },
+    "src/booster_mjlab/amp/runners/periodic_evaluation.py": {
+      "bytes": 7198,
+      "sha256": "836c57d8080d5a73a6a3591c3b02d919a2b45dbf682b3c0c1fc66c5d87798cb4"
+    },
+    "src/booster_mjlab/amp/runners/reward_mixing.py": {
+      "bytes": 1771,
+      "sha256": "9afa8cccb69150ed188d6ebe526c9174868978ad529ee283851f8f7ad1beba64"
+    },
+    "src/booster_mjlab/amp/utils/__init__.py": {
+      "bytes": 80,
+      "sha256": "f74935d26f1bd2fb9768dc487112df244c78fa4cc709e21e357b5595f2fd4113"
+    },
+    "src/booster_mjlab/amp/utils/default_joint_positions.py": {
+      "bytes": 1646,
+      "sha256": "bb6a01d86182c117be2ab7a00f17b59bd3e5cdec8abc38c01fdb46a554e8067d"
+    },
+    "src/booster_mjlab/amp/utils/interface_loading.py": {
+      "bytes": 1148,
+      "sha256": "ac0aa0f52839186b3a578f43a7cc5df45dbddde98637ed1d4ddadbb9524640df"
+    },
+    "src/booster_mjlab/amp/utils/normalizer.py": {
+      "bytes": 1648,
+      "sha256": "e4ca97b09e775a3d6f517a8841fcdf539ffef0379bb1f0be059548eeb3d34490"
+    },
+    "src/booster_mjlab/environment/__init__.py": {
+      "bytes": 945,
+      "sha256": "9dca77d068d4afcdeba513d6a92d5c673487fc306ac1374d75ed36b0fab761ac"
+    },
+    "src/booster_mjlab/environment/ball/__init__.py": {
+      "bytes": 38,
+      "sha256": "7c05d4d29b3c07a3435225878a2a602fc3f573e5c97d329f307c4bba9384e675"
+    },
+    "src/booster_mjlab/environment/ball/ball_constants.py": {
+      "bytes": 6858,
+      "sha256": "ab21e9eaa1b1bad9edb5c2881f3bdf5dbbeb39392711dacbbcca13b6facf3c31"
+    },
+    "src/booster_mjlab/environment/ball/xmls/assets/ball_size5_0.obj": {
+      "bytes": 169374,
+      "sha256": "da8d54f01967ecba4a577f2706b54e01b49937a598d9a5e49718133b86541dd3"
+    },
+    "src/booster_mjlab/environment/ball/xmls/assets/ball_size5_1.obj": {
+      "bytes": 56546,
+      "sha256": "06f60d0e23fa61fd51146233e2e1f31796b11ef65f32eb46f93980295d25ef93"
+    },
+    "src/booster_mjlab/environment/ball/xmls/ball.xml": {
+      "bytes": 1373,
+      "sha256": "53821d7e05f64172a13ea1e639cbabf12893c3d05d9a447adaf693e6b448072a"
+    },
+    "src/booster_mjlab/environment/goal/__init__.py": {
+      "bytes": 38,
+      "sha256": "7850af55c2042276b41b7ef31dd29a02276d66f8002985133da67efa5e75dc7b"
+    },
+    "src/booster_mjlab/environment/goal/goal_constants.py": {
+      "bytes": 2975,
+      "sha256": "02f82dc4d83a4c79cd6467ccac59fda9db0767a1364ffc2eae9cc0a3fd92beaa"
+    },
+    "src/booster_mjlab/environment/goal/xmls/assets/goal_180_120.mtl": {
+      "bytes": 227,
+      "sha256": "cc83669ee506ac35128467fdb6c7aebd4b4dc6ca45de1c2652a695c8b6e94578"
+    },
+    "src/booster_mjlab/environment/goal/xmls/assets/goal_180_120.obj": {
+      "bytes": 283954,
+      "sha256": "31da7ca46c96ee88bce38a619e6442ff6100f0deb9756f52bae862a6d1ab7727"
+    },
+    "src/booster_mjlab/environment/goal/xmls/goal.xml": {
+      "bytes": 2763,
+      "sha256": "0f987324d5a7c6372a87fb4a06255e1533b7421c49bb805a0c5343fd0ed13a4f"
+    },
+    "src/booster_mjlab/mdp/__init__.py": {
+      "bytes": 67,
+      "sha256": "02c9f7220fda9aa4749d26c2ba5d5aca17f64e115463ae481a5067ce39c47b9a"
+    },
+    "src/booster_mjlab/mdp/events.py": {
+      "bytes": 13826,
+      "sha256": "9472a6728872f284138d64772a61f92e58d4c9761d5de135018582fd77a45b59"
+    },
+    "src/booster_mjlab/mdp/observations.py": {
+      "bytes": 2553,
+      "sha256": "4775266b288c1ee553f194e9de89da36b8102d3358753951b931bf874996f444"
+    },
+    "src/booster_mjlab/mdp/terminations.py": {
+      "bytes": 1256,
+      "sha256": "24dbe38836cfa6b1e41cb207bb466cd1102f53482e56559f64e3e83ef7e3b9ce"
+    },
+    "src/booster_mjlab/mdp/terrain.py": {
+      "bytes": 1537,
+      "sha256": "ea3d9f6c22f86f61a8e9b748301590ec732461a8c0e2dbd5d431e750d5d084a7"
+    },
+    "src/booster_mjlab/motion/__init__.py": {
+      "bytes": 1674,
+      "sha256": "a6b73bcfbcf936ecd9f4b40c9a11f15faeb4375a8e6507f859bff290695699b8"
+    },
+    "src/booster_mjlab/motion/flat_foot.py": {
+      "bytes": 10618,
+      "sha256": "c853ea4cd170e0a03701647034f5a66f54d30eb7c9c70feca3340865da8105cc"
+    },
+    "src/booster_mjlab/motion/goalkeeper_retarget.py": {
+      "bytes": 35318,
+      "sha256": "6b766a854a4796e942ac47c53bedc7e395027db73b1dad19e5de39c4b4acebcb"
+    },
+    "src/booster_mjlab/motion/hf_motion_dataset.py": {
+      "bytes": 4763,
+      "sha256": "88f3152b7b2ddbf8a6e78f7559e57c294c77e4d22edc8d19f38cd4df860aed6f"
+    },
+    "src/booster_mjlab/motion/motion_augmentations.py": {
+      "bytes": 9914,
+      "sha256": "2c2baf2af79c06e0b35e074633f2c160b313ea07c95a9565d822cb8c14fa4b07"
+    },
+    "src/booster_mjlab/motion/motion_data.py": {
+      "bytes": 15787,
+      "sha256": "56a25026f1bdfcc0bd0ccf51fe744c5acc80dcce4a2c76eccfd0048e9d4a605e"
+    },
+    "src/booster_mjlab/motion/motion_loader.py": {
+      "bytes": 13527,
+      "sha256": "bcd25d7016d5154990daa080d555a3dde5ed259bc5d34d5dc553ee708065a362"
+    },
+    "src/booster_mjlab/motion/resampling.py": {
+      "bytes": 2824,
+      "sha256": "0c6353a7818677b4d08bc9e0e896eb4583f1a3c2a1e4a905b807b636c4948785"
+    },
+    "src/booster_mjlab/rl/__init__.py": {
+      "bytes": 558,
+      "sha256": "6f59554b730159459cc88d23a6f9ca62aef72a19be6b7157f494f5f9ca2f9651"
+    },
+    "src/booster_mjlab/rl/config.py": {
+      "bytes": 7543,
+      "sha256": "5e47c582ed65970db69b7d24d962cd6a01a724c49344b311bc4e7785c6aeeaf2"
+    },
+    "src/booster_mjlab/rl/exporter_utils.py": {
+      "bytes": 4699,
+      "sha256": "89861b3b0e446223fe213690d8315c610c51341188e76a3b4f3bc1243d462887"
+    },
+    "src/booster_mjlab/rl/fast_sac/__init__.py": {
+      "bytes": 392,
+      "sha256": "1aa1a04ec3d14a3a1fbc50b148756bb318af703c2a3e7595a8c7cfaf3d2e4277"
+    },
+    "src/booster_mjlab/rl/fast_sac/fast_sac.py": {
+      "bytes": 34467,
+      "sha256": "67b8a8c6e96cea2b83a468e6d70de9b679f4912755f08694d5b92008f8efbab0"
+    },
+    "src/booster_mjlab/rl/fast_sac/networks.py": {
+      "bytes": 10075,
+      "sha256": "7afab5e82f0ff84838f5b273755e963302a0e4f40856106c8825bfc3604d3c0b"
+    },
+    "src/booster_mjlab/rl/fast_sac/replay_buffer.py": {
+      "bytes": 8994,
+      "sha256": "acc24236c1101b5a677ef72fba1686c6538381bc0e7b4a8abbcf889bbb734453"
+    },
+    "src/booster_mjlab/rl/fast_sac/runner.py": {
+      "bytes": 6336,
+      "sha256": "d466c28687a370874c56f99478918e25f3ce0cde54e53c159d6f6db56c358aa5"
+    },
+    "src/booster_mjlab/rl/muon.py": {
+      "bytes": 3121,
+      "sha256": "07865862d91945de2ea32f39f399e3234095209898027504d52ac953fef6a87e"
+    },
+    "src/booster_mjlab/rl/runner.py": {
+      "bytes": 1235,
+      "sha256": "b932498bf6acc57e01b8d25b4212e0b2e9c279a0c38bfedf46a351257e589dc6"
+    },
+    "src/booster_mjlab/robots/__init__.py": {
+      "bytes": 362,
+      "sha256": "1d650962d6a61b8a5a1fc32d31efda13125601d601ba6ae60b1d59910e03f1e2"
+    },
+    "src/booster_mjlab/robots/booster_k1/__init__.py": {
+      "bytes": 27,
+      "sha256": "5be3c8b4cb34e9b94538d0d5e05f16d55a0fca187295a4a491324f67fc1d7785"
+    },
+    "src/booster_mjlab/robots/booster_k1/actuators.py": {
+      "bytes": 1399,
+      "sha256": "060f17872ef202d33f76e072a68349aca1311ff73782b518d5e098c5b09322a7"
+    },
+    "src/booster_mjlab/robots/booster_k1/k1_constants.py": {
+      "bytes": 10077,
+      "sha256": "85b36f8358e2fd4408570f11c7fda9ddc4eba3f0d84e4154b4ad0acaa9be5a5f"
+    },
+    "src/booster_mjlab/robots/booster_k1/k1_parallel_constants.py": {
+      "bytes": 8295,
+      "sha256": "72b18784648ed4fabd5594935a1d3aea0fc003c327c4020fe6c1e47959ba1011"
+    },
+    "src/booster_mjlab/robots/booster_k1/parallel_ankle_ik.py": {
+      "bytes": 6387,
+      "sha256": "fddb925976ae1c1ba828db201e5d82d8ea3a94dfc13ce076ce5b80c434709adb"
+    },
+    "src/booster_mjlab/robots/booster_k1/parallel_retarget.py": {
+      "bytes": 4666,
+      "sha256": "e13c7c4ef28c5cf6aa61f47f8717b71a9ad24b1d6296e7fc4db996195c68bcd3"
+    },
+    "src/booster_mjlab/robots/booster_k1/sensors.py": {
+      "bytes": 15129,
+      "sha256": "f289a44c70aae61a33a3e7d5d5d32830c1a8dd511be5f1d1672e446ef33a1f58"
+    },
+    "src/booster_mjlab/robots/booster_k1/torque_speed.py": {
+      "bytes": 4878,
+      "sha256": "085ad9e4f79832cf174bf7b24fd4869a56900c451b7b96ecb26b658a1646887c"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/k1.xml": {
+      "bytes": 18061,
+      "sha256": "c4da49ae6a37f6071c0a01eea3e14530e839f02aaef8d7d968fc3147a78f9a10"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/k1_parallel.xml": {
+      "bytes": 24514,
+      "sha256": "f42380505e9a49e5e0902f943c86c2cf50b861a88226c24cedeac7e0062fdefd"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Head_1.STL": {
+      "bytes": 509184,
+      "sha256": "9ab00ca2c2ae9b27cdd54cdbbe7d9e50b1873f5815163aef5d719beceb445c96"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Head_2.STL": {
+      "bytes": 1502334,
+      "sha256": "ae8f81b864fd0f16efaab6b0ee697a0fd80e54c2bd38f48526a326bc03085020"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Head_2_Collision.STL": {
+      "bytes": 4684,
+      "sha256": "267b252c5ea867910ec536fdbe47def43133b743a53af1a813277fa064395d52"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Head_2_ZED.STL": {
+      "bytes": 4445234,
+      "sha256": "af0568dcba894d67b8fa3184569db0d64020e3bef7ab40b2684ffc6458e8c666"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/K1_left_foot.STL": {
+      "bytes": 428784,
+      "sha256": "cd848125142f37ac2f1513b01286057d270839912cac1e5525c66de527895ba8"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/K1logo.STL": {
+      "bytes": 150584,
+      "sha256": "93aab425a2e953fdd1c704ce9d9a4fb8d8431da9cc0cc4d2648838b11c47b487"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/L1_XX_Ball.STL": {
+      "bytes": 117684,
+      "sha256": "1e668ea0d7e1b42f83c2de6f2a01682d18c420bef56a334d6842e17226964deb"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/L1_X_Ball.STL": {
+      "bytes": 117684,
+      "sha256": "48036910b576cc3536945fcad2963f0fb1e39c0a7749586ef2ed127217271eb1"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/L1_Y_Ball.STL": {
+      "bytes": 117684,
+      "sha256": "48036910b576cc3536945fcad2963f0fb1e39c0a7749586ef2ed127217271eb1"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/L2_XX_Ball.STL": {
+      "bytes": 117684,
+      "sha256": "9008bd32fb3d396f00c5f6ae34def57c04ad4f0a65365389ac5cb0c3131a1e5e"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/L2_X_Ball.STL": {
+      "bytes": 117684,
+      "sha256": "39c0db9c3689ac195efdc441ef1ec5ac7d481692e54d73f5f55ff0a623ee3685"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/L2_Y_Ball.STL": {
+      "bytes": 117684,
+      "sha256": "39c0db9c3689ac195efdc441ef1ec5ac7d481692e54d73f5f55ff0a623ee3685"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Left_Ankle_Cross.STL": {
+      "bytes": 105984,
+      "sha256": "1798cb3b9721d82c913ce4b0080da9c0eaa69749445bc4a8d6f13dc6a69da232"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Left_Arm_1.STL": {
+      "bytes": 142584,
+      "sha256": "e1a6de4b34f17260daa09b81aa3bc115d450787b808190aca286073b45540775"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Left_Arm_2.STL": {
+      "bytes": 1258184,
+      "sha256": "b5861bc9f6119baf50f131bbc4f6420867e63c7c1de31792d1e788cac70ad8ae"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Left_Arm_3.STL": {
+      "bytes": 147484,
+      "sha256": "5424bdfedad4e70edc2dab6587bf0062c44489768c6e53ba4c2e58d700267f78"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Left_Arm_4.STL": {
+      "bytes": 117584,
+      "sha256": "e7de1dc79b85b23792eaf8d49688891876f46b4eab7234f2513ae9e241a72b14"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Left_Crank_Down.STL": {
+      "bytes": 374384,
+      "sha256": "6029af63bb74aef9cdc6591d42d03820ed66c4229a8d71205cf787a00d18d2af"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Left_Crank_Up.STL": {
+      "bytes": 374384,
+      "sha256": "8be37024b0668c6c6968845dda90d3b0ae463f0a1d78940ab796782c8b492903"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Left_Foot.STL": {
+      "bytes": 2244834,
+      "sha256": "1a391f4b3b87a27726e09f15f6d2ce7795c702c13c0d76307d4756d8aeaadde3"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Left_Foot_Collision.STL": {
+      "bytes": 3084,
+      "sha256": "1b61d43d5ab1f4ddc2c70cc099a8f3e419c97139759b184e5eb49ba8c3d22375"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Left_Foot_old.STL": {
+      "bytes": 661684,
+      "sha256": "8dd6582601ad0679683b2c3cb4253adf630893ac43f3a131c62dd75c3d9d9a74"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Left_Hip_Pitch.STL": {
+      "bytes": 132784,
+      "sha256": "ca604e643aaf41ec4d05c8a13ff66ce39587f9d80be7268376c2a6368decd55f"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Left_Hip_Roll.STL": {
+      "bytes": 37584,
+      "sha256": "aa278205ca751295c3d073ca3ddf682762a66218e6e5f239a22109b1d8f5ecf9"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Left_Hip_Yaw.STL": {
+      "bytes": 211384,
+      "sha256": "2d8ed37c3a7c954937d5e3b462869f93292e4c4b76047fd4667380fedd3d66d2"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Left_Link_Long.STL": {
+      "bytes": 181584,
+      "sha256": "df3ee938304e26bd752bb31a571896e08445a8e2232c8977e20c56f55d75bb92"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Left_Link_Short.STL": {
+      "bytes": 188584,
+      "sha256": "8b6dd6f8cc8a6c7cbb344390b5171ec21b878d4a929b0285864751898cff5e9d"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Left_Shank.STL": {
+      "bytes": 314184,
+      "sha256": "0e99f5850ba752492a7d5fa0fb066efae03823cb4020e7e57a38e652a34be85c"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/R1_XX_Ball.STL": {
+      "bytes": 117684,
+      "sha256": "ec00f40d361b80aec85a24d5899424266ffd116f62426f1dbfbc6b29999525dc"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/R1_X_Ball.STL": {
+      "bytes": 117684,
+      "sha256": "cc8889f243a7b3966b675961164cbbb50bb83d0ab832049f0d7d92335cbe43d2"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/R1_Y_Ball.STL": {
+      "bytes": 117684,
+      "sha256": "cc8889f243a7b3966b675961164cbbb50bb83d0ab832049f0d7d92335cbe43d2"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/R2_XX_Ball.STL": {
+      "bytes": 117684,
+      "sha256": "7baa5dc5f93dea8bfc8997ebf58abbf41907b6984b05db3ad9ebca3ea9fd58f6"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/R2_X_Ball.STL": {
+      "bytes": 117684,
+      "sha256": "f3254f620659e20503e6b386a23b577fa3882409aa7ba819a786a441dba1e2a4"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/R2_Y_Ball.STL": {
+      "bytes": 117684,
+      "sha256": "f3254f620659e20503e6b386a23b577fa3882409aa7ba819a786a441dba1e2a4"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Right_Ankle_Cross.STL": {
+      "bytes": 105984,
+      "sha256": "fd59798e9b4b55661372b601db3dbec9ef5567256b631c3d679a2e3446638256"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Right_Arm_1.STL": {
+      "bytes": 142084,
+      "sha256": "1dc1518437d0b2de09d7c559d13f620ee4910b985ca0b70cb387f29fad67a7d6"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Right_Arm_2.STL": {
+      "bytes": 1222784,
+      "sha256": "2f7f4bf14aac5fdb06974c2336be24b5f5577b069a6e0a36e98a443779bb15cc"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Right_Arm_3.STL": {
+      "bytes": 216234,
+      "sha256": "e3ae9cbd20736f4c3b29b2a455b07d8a59e6c093258d467fc20ecd4dc4b7486d"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Right_Arm_4.STL": {
+      "bytes": 117884,
+      "sha256": "4a70e0006cc89bfeacb9b825821cdf715113b9cf7d267de6fe4b64ad3e5b9aad"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Right_Crank_Down.STL": {
+      "bytes": 374384,
+      "sha256": "f04e3b5badf9c5f84bfa386bae2852be80481ec56f8f97ce7bfb2f8d6d0c80aa"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Right_Crank_Up.STL": {
+      "bytes": 155984,
+      "sha256": "1fab2a0a32fc4395aa254482b51e8c18e3223b0d0d051b3abcabf0da78794c5d"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Right_Foot.STL": {
+      "bytes": 2245984,
+      "sha256": "059b969922a9a31eb40828206070731d3612453f3aa3c2559702c566abb4b0fd"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Right_Foot_Collision.STL": {
+      "bytes": 3084,
+      "sha256": "93a9eb7405fe31e418fca46dbe242fe3820a2d4ae66011aa45bfaeb3d3dc900f"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Right_Foot_old.STL": {
+      "bytes": 661684,
+      "sha256": "09d148b13607357b9624087f97313ca7629113cc13ea8f31dd11f92aacabd5cb"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Right_Hip_Pitch.STL": {
+      "bytes": 132784,
+      "sha256": "ab6052ca8f6a2ddf75ad536e3daf51024cbd8f6b9fa5ca36a8ac966347d850ac"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Right_Hip_Roll.STL": {
+      "bytes": 37584,
+      "sha256": "9655e49b0ae12366eb8dba28dcc9593d63d6ec7a8431d90dc692041c8bb74765"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Right_Hip_Yaw.STL": {
+      "bytes": 211284,
+      "sha256": "dd54f3cd1cdbaead210692a4cd4e131a1b696ceefd9715ab1eb6a8e9f44d88aa"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Right_Link_Long.STL": {
+      "bytes": 181584,
+      "sha256": "fd8474e54cc1738247b3ac7841f171fe1befe21918e5aa7e458c6a6cf9a2f151"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Right_Link_Short.STL": {
+      "bytes": 188584,
+      "sha256": "13fc390e6a225f057090b7185b9a1fc6cfb664bd159cadcdd8e041cb60e5650f"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Right_Shank.STL": {
+      "bytes": 314284,
+      "sha256": "6a7e831055148894ba623bf8d2eca27f2cef32e324819566c39e33cb12c0b4f9"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Trunk_1.STL": {
+      "bytes": 247484,
+      "sha256": "9a48b7fc366dac059c1a0a446abbf6fe205cacce034c4e72f9ba6e256e6ff648"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Trunk_2.STL": {
+      "bytes": 128384,
+      "sha256": "2a6c08aa314083f834d0a15c0028124c9778e6593aca150f7e45e6469dd5cf39"
+    },
+    "src/booster_mjlab/robots/booster_k1/xmls/meshes/Trunk_Collision.STL": {
+      "bytes": 3084,
+      "sha256": "67f6c63d8e42cf610c94668531678f8413606b820667ac133aa12ac159ef2894"
+    },
+    "src/booster_mjlab/scripts/csv_to_npz.py": {
+      "bytes": 14333,
+      "sha256": "770d094ddecbef495757d2d0b86525c1e4898f9856a25cbd9fc8a88e3f045d82"
+    },
+    "src/booster_mjlab/scripts/diagnose_goalkeeper_amp.py": {
+      "bytes": 5289,
+      "sha256": "91ca7ca30543c4d119eb8a68f971ce8f3a03922bbed6af7d9c47bb6a7351fa97"
+    },
+    "src/booster_mjlab/scripts/diagnose_goalkeeper_learning.py": {
+      "bytes": 2860,
+      "sha256": "96ae84e69ef068b647c8d33d2031b0bd17af24967fba9dfe48524af25da8ea2d"
+    },
+    "src/booster_mjlab/scripts/diagnose_goalkeeper_policy.py": {
+      "bytes": 28336,
+      "sha256": "af6a5601163b7d4ccd82ad239d42ba8ff120c3da6564eb45058ccf32ef13ba57"
+    },
+    "src/booster_mjlab/scripts/export_web_demo.py": {
+      "bytes": 20649,
+      "sha256": "cc92b094f526a2f0c426a6e632ca9536d5048dd9783d41e9d50543dd03636dcc"
+    },
+    "src/booster_mjlab/scripts/flatten_goalkeeper_feet.py": {
+      "bytes": 2406,
+      "sha256": "989047366f1e61ba4292db42c428b00c76cce1009c00ca0ac9b0892d63955bba"
+    },
+    "src/booster_mjlab/scripts/goalkeeper_hand_timing.py": {
+      "bytes": 9392,
+      "sha256": "665bb8e222cea691772d54d0ed14ad51d9429d4141ee61ed2d1cec7ad1967ad5"
+    },
+    "src/booster_mjlab/scripts/motions_to_hf.py": {
+      "bytes": 9240,
+      "sha256": "5793097ded0b670b9da227a536870b27048759e13c5124556b75f597f9a2d87e"
+    },
+    "src/booster_mjlab/scripts/play.py": {
+      "bytes": 1809,
+      "sha256": "fc8e6e98727778f82027d2df91c45f645e6add6bb5d2ed2bef63603eb0c7c6bc"
+    },
+    "src/booster_mjlab/scripts/retarget_goalkeeper.py": {
+      "bytes": 6987,
+      "sha256": "0cf8511b46291aa55c325bf2dad9f513dcba14fabc2e8a29ff095694c040c8bf"
+    },
+    "src/booster_mjlab/scripts/train.py": {
+      "bytes": 2679,
+      "sha256": "d2fd92b476a0c7d0fd0eea5d9211f85e6097242ae13506c7e76716c1e67f77c7"
+    },
+    "src/booster_mjlab/scripts/upload_motion.py": {
+      "bytes": 10034,
+      "sha256": "6d789662efbd27e377bdae1e995e2dc6b7ae0f56dffe4609c5863782774dc5a1"
+    },
+    "src/booster_mjlab/scripts/utils.py": {
+      "bytes": 1562,
+      "sha256": "81978822ade8ba4c2f6e95888f613f70a7ae2a6fa739ce879b0889b9bcb76f72"
+    },
+    "src/booster_mjlab/scripts/visualize_motions.py": {
+      "bytes": 81992,
+      "sha256": "975ed32aed532f10452c6d76ff0106f48da729758ec5419f1f9c28c63f2110c7"
+    },
+    "src/booster_mjlab/tasks/__init__.py": {
+      "bytes": 129,
+      "sha256": "6102c3e628d940141655ca9b96d5186334c548dbcd5741e4f93c5ac7a60cd0c6"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/amp_interfaces.py": {
+      "bytes": 6988,
+      "sha256": "36acd3d6894feea0182abab212832eb319cc6f67c3eea8efcb54ff48afdc850b"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/config/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/config/k1/__init__.py": {
+      "bytes": 1569,
+      "sha256": "243af5e29926fa7f4f5af0ea1b56b2880705602d39bc245cb869eae39ff3fdb0"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/config/k1/amp_registration.py": {
+      "bytes": 1065,
+      "sha256": "fb303043e7794aa52b6644c6591672d20c08b9ed2812463854db9a74d53f649c"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/config/k1/env_cfgs.py": {
+      "bytes": 12572,
+      "sha256": "a327752daeee2eb48837528367469ceb5b98409beb6db800f23de83b5b7a481b"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/config/k1/rl_cfg.py": {
+      "bytes": 3225,
+      "sha256": "44b30a7563efe377f8107c873fcb9347849b79d2d77a0d0acfb3e5b10a9e699b"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/evaluation.py": {
+      "bytes": 15190,
+      "sha256": "1373727c1196958ec799c8867444bcad79f69a3130b52e6ee359a4926055c690"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/goalkeeper_env_cfg.py": {
+      "bytes": 6538,
+      "sha256": "1028355af5ae7efe5c71d93bdf507236fe4e6d556c8c22e007a14da5820417dc"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/mdp/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/mdp/foot_coverage.py": {
+      "bytes": 4270,
+      "sha256": "8b974a7c1bf0c008520e1335eb07cbe4ca60822e3fb6f068a7923d91dec20b52"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/mdp/interception.py": {
+      "bytes": 9602,
+      "sha256": "d298c1a139c50721b81d871eec29cc17be37d36550bba868d3134c74cd72341b"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/mdp/metrics.py": {
+      "bytes": 2187,
+      "sha256": "480feab879f58184f2b3c85afe4796cc3f768702a79d06d8b3769037b7e1ac7f"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/mdp/observations.py": {
+      "bytes": 1788,
+      "sha256": "c83d0e30bbad45eedbd8b03cfccf4e9fab2000bc260d936125ddb820f26d1293"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/mdp/outcomes.py": {
+      "bytes": 11224,
+      "sha256": "575756e70e0b74e4393d9ad473382dbc5357c69d452a95a02eaa63774b1d4346"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/mdp/rewards.py": {
+      "bytes": 33200,
+      "sha256": "19d6f2a39d0936fb454107a1f30c1bd2b4a40f3f17dcbe81f0d5d3af6d4a1318"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/mdp/shot_state.py": {
+      "bytes": 15197,
+      "sha256": "efba06ee616afe92574f3c1e0fbf426d3d56895206fad8a6ae1e43e4eddc7673"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/mdp/terminations.py": {
+      "bytes": 1148,
+      "sha256": "34d3e4d03e3b35931c3cff28881006a8a1532e68e528bbd7a0ecc5016b981e59"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/scene/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/scene/assets.py": {
+      "bytes": 2081,
+      "sha256": "51d0f45e05d5cad865bd194d2c5b6ac49e9a44518bf937aaa06ed1368de1a4c0"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/scene/events.py": {
+      "bytes": 13274,
+      "sha256": "4d158153a341a47919fc5e321dde6ab65cfef547fde83c3e95d36d4f096baabc"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/scene/scene_cfg.py": {
+      "bytes": 894,
+      "sha256": "c1ac007441457601ae3de45fbe7962dc328bde0a54bc6e7a2357f707550a6368"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/scene/settings.py": {
+      "bytes": 6578,
+      "sha256": "31d8cfc6bbaa1ad4f79d013109e90720cae5e1cd9e7e56f813f668c1aa30cfa4"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/__init__.py": {
+      "bytes": 80,
+      "sha256": "61623e7c06ebe39b46d9dd1b07b1f7c259be41d72a718d2e51444d24cbfa1521"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/actions.py": {
+      "bytes": 2093,
+      "sha256": "478dc0ad9a161f66efbb9fd623f1293bbd27db19c2d1f6f4cbc0ab956f567657"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/config.py": {
+      "bytes": 9241,
+      "sha256": "5fd97acc2cd4667487903f08e9c181c35ddf6124c40d0256e312d44b51be9689"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/diagnose_reach.py": {
+      "bytes": 10220,
+      "sha256": "585434bd2be404aded34c9b15c57560e769178f7b803b01b5fedc1e05a1b9c6d"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/events.py": {
+      "bytes": 8370,
+      "sha256": "0a41527eaedcace964d5d666810f467310d24b7beae40090274f9f853af2feac"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/export_policy.py": {
+      "bytes": 3084,
+      "sha256": "6ed335b1d513987dbde0f6fa477ae1e1673d64b55d0196190afa496955cea48f"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/jump_state.py": {
+      "bytes": 1013,
+      "sha256": "96cd9eb80f6b1210cef6ab0a6993178455c25bb3d953ff0cba96ab757abfc410"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/k1_rewards.py": {
+      "bytes": 6057,
+      "sha256": "a6a3852e93d3cc77dba31e2bdb25fcad2f5fc1730811b115591f4196f3f7840e"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/physics.py": {
+      "bytes": 4505,
+      "sha256": "536a74624b51effcdbd42d2ad5bdf890c73f477b5e4d104f97d9741dc2be1bd3"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/runner.py": {
+      "bytes": 17154,
+      "sha256": "7475bca40b3715507f7d4e273b71a03743a00815632b9a52a861210d82b55246"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/settings.py": {
+      "bytes": 6307,
+      "sha256": "53093ae43d0fe00aa9d82d2b13059c24119a6e6af6c13ce2b9bbdd33bbcfc0d4"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/state.py": {
+      "bytes": 13528,
+      "sha256": "bc7a1fdd30f5cd8faba243037290d7b37614e010f377de61cd29524086b4f7dc"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vendor/LICENSE-LEGGED-GYM": {
+      "bytes": 1729,
+      "sha256": "9b09aaf0658c831310b81a5efc43073b4cb5ea3baeb19fa36f09cf0cab74fc8f"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vendor/LICENSE-RSL": {
+      "bytes": 1645,
+      "sha256": "8b4a99b53e3eb96dafc69fe08b2c9b0242512fa9fa508e735217f1d06798d35f"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vendor/LICENSE-UPSTREAM": {
+      "bytes": 20878,
+      "sha256": "6c8cd1cdbe7accec4f63b6c3afb45ce0ffae9ed6abc0ca55acf5900b37970a82"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vendor/NOTICE": {
+      "bytes": 268,
+      "sha256": "735588d3737726c1d0324ebbdcc000b13b991c06b4ddf35ba620dbbe1df9c14d"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vendor/__init__.py": {
+      "bytes": 79,
+      "sha256": "4840c6b5519fa62cb0b77aa66a17cefeb1f6b29b946f0ee1eb8bed42b11ffc06"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vendor/actor_critic.py": {
+      "bytes": 9331,
+      "sha256": "4c7afeec2b409f35b89b6dd1c5f93273bfa59310ff576486eed45c261e79c151"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vendor/amp.py": {
+      "bytes": 8139,
+      "sha256": "677d6e4be49853371a3492f1f9d23eb2987bff0ce33b6d925fc080bc288a1640"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vendor/normalizer.py": {
+      "bytes": 2683,
+      "sha256": "25f9357431ce32697e46754d6b2c9d9d304e83cfbc059d68cd8c33eebb3ec05c"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vendor/ppo.py": {
+      "bytes": 15397,
+      "sha256": "c9cf98e256a28142d0c749efd907f1a43cf6651cdca0a1c98d2a3051bac303e9"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vendor/rewards.py": {
+      "bytes": 11086,
+      "sha256": "6c18b5593f33b0bdb21601dc94dae4d705b65aaf5e632dae7bbd576d5fdca591"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vendor/source_manifest.json": {
+      "bytes": 1594,
+      "sha256": "6f28fe9afceb28027042cadcd3b2d889e9858e139cb6c181a3a51bfb67a83799"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vendor/storage.py": {
+      "bytes": 9183,
+      "sha256": "fff463ece1adb982049ce10e4d94aa6b5ed11f9342a4b6223b9bc6c507a3b8cd"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vision/__init__.py": {
+      "bytes": 1872,
+      "sha256": "415f0ee455162875ddc2d9a6bdb8b09fecb86cb43ce567d6705b35e5568b3e27"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vision/augment.py": {
+      "bytes": 5762,
+      "sha256": "250337b75dd4af95c8beaf905fc4b9282283557fb9365f18d74ab6978e4b068f"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vision/ball_input.py": {
+      "bytes": 5196,
+      "sha256": "f6013812f789d954683ec6857d898bb97b9faaca074f51425712cbbafcdef556"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vision/camera.py": {
+      "bytes": 2776,
+      "sha256": "ce94b04565d00951c99be3ccae56cc0bdda700c407f435da0e7e733ec75c461c"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vision/config.py": {
+      "bytes": 2695,
+      "sha256": "bb9f9cb4f5837a0d0b6b5c0a297484a95530cd7a71a980e7e1b8c2b6afd1c0cd"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vision/detectors.py": {
+      "bytes": 2642,
+      "sha256": "1cee0488a3497a66c9cc3a05a0c4ae7ad41e6bad0507b9d0ad780b8c7ee8dff6"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vision/evaluate.py": {
+      "bytes": 6074,
+      "sha256": "6ffb40abab066c5452fccf8a881df79cee182d81afe27fd2041d8d9ab4969dba"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vision/frames.py": {
+      "bytes": 3012,
+      "sha256": "7215fbd09dae5ba224a38cb495ce48706aba2ebc26d679ca814981ad24523c71"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vision/make_yolo_dataset.py": {
+      "bytes": 6684,
+      "sha256": "7e9cfe501f31021b3a458a3a86c9061f7cb6549a28fa8c242d36ab0d0cf30556"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vision/measurement.py": {
+      "bytes": 8344,
+      "sha256": "55c4b69bcfd32c4723da7e259d1de76e6fc17de65a6b463d8c5e22b58f1b3eb3"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vision/occlusion.py": {
+      "bytes": 1916,
+      "sha256": "d827e4459611f5607092285b0277f21d2b0f01bf23e58698a8e93b197d871f32"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vision/pipeline.py": {
+      "bytes": 2447,
+      "sha256": "65dd35e5a01bcd5cf3dd05de86dc2973bb174622badf744d4bd531a837cd5456"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vision/realtime.py": {
+      "bytes": 3211,
+      "sha256": "7145431e1641ea2908c8b1f33b8d2b3f424a9d1a0d67fe254497e0ccd9552856"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vision/tracker.py": {
+      "bytes": 5128,
+      "sha256": "57df4ff5c66733d170a95a4291eeddbd8caccee3ddd72255675355bae4663417"
+    },
+    "src/booster_mjlab/tasks/goalkeeper/source/vision/train_yolo.py": {
+      "bytes": 1862,
+      "sha256": "5f360d8fe0a5d0ce5ff927d8e88eed7c527a5c30d6250409a662cef99698b39c"
+    },
+    "src/booster_mjlab/tasks/tracking/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "src/booster_mjlab/tasks/tracking/config/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "src/booster_mjlab/tasks/tracking/config/k1/__init__.py": {
+      "bytes": 503,
+      "sha256": "c810149fb7dce92a4accc8524db61e7dc74a0140b6bed8008a10f59bd1a7c818"
+    },
+    "src/booster_mjlab/tasks/tracking/config/k1/env_cfgs.py": {
+      "bytes": 6502,
+      "sha256": "5c4b9daf9dc9e3a8ef11faaacb5f3373a554eb57c19e2bd5b1b04b4e02ce9665"
+    },
+    "src/booster_mjlab/tasks/tracking/config/k1/rl_cfg.py": {
+      "bytes": 1381,
+      "sha256": "c73bb4913bc1c04d3df5687adee70e09020dfa90dea52c8473b7797a613cef17"
+    },
+    "src/booster_mjlab/tasks/tracking/tracking_env_cfg.py": {
+      "bytes": 2860,
+      "sha256": "8d602bd328c9ad2b6ee76b33c2249aeef0821c78ff7ee6f9b3983f7694dfa15a"
+    },
+    "src/booster_mjlab/tasks/velocity/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "src/booster_mjlab/tasks/velocity/config/__init__.py": {
+      "bytes": 102,
+      "sha256": "62fe01e5ddf0809403d72527d11456a7d90d416fab17dd0354510a00e16882b4"
+    },
+    "src/booster_mjlab/tasks/velocity/config/_amp_wrapper.py": {
+      "bytes": 3419,
+      "sha256": "8266fdba1b3d6a4432fbf9b1688d7340b595ecdcaaef056169d6886b3ceb5a80"
+    },
+    "src/booster_mjlab/tasks/velocity/config/k1/__init__.py": {
+      "bytes": 2439,
+      "sha256": "808163e042f3c618c9aa0472e164d0793513c313fb74174f0b48c817aa44f5c2"
+    },
+    "src/booster_mjlab/tasks/velocity/config/k1/env_cfgs.py": {
+      "bytes": 6110,
+      "sha256": "84338adf8a690a128a56b13c8f239f11f444651304a34d7b8d522aa49707a4cf"
+    },
+    "src/booster_mjlab/tasks/velocity/config/k1/rl_cfg.py": {
+      "bytes": 5069,
+      "sha256": "b1afb5fad440c291770307159ea841b3d93e9055008ed2c932d1baa69ed4029a"
+    },
+    "src/booster_mjlab/tasks/velocity/config/k1_parallel/__init__.py": {
+      "bytes": 2929,
+      "sha256": "435ea6c627678d7e48df6d0702afe49b610d1809efe00916cf90699cd0c0c376"
+    },
+    "src/booster_mjlab/tasks/velocity/config/k1_parallel/env_cfgs.py": {
+      "bytes": 3926,
+      "sha256": "18324770d032423d31c41092e153840ef64e63c9b968d9ac248b3ad47d9b596d"
+    },
+    "src/booster_mjlab/tasks/velocity/config/k1_parallel/rl_cfg.py": {
+      "bytes": 2917,
+      "sha256": "fe951b306adf5f8023cd0805fbbd04ceeb81bca37c6d65789111b811bc4f86e8"
+    },
+    "src/booster_mjlab/tasks/velocity/mdp/__init__.py": {
+      "bytes": 206,
+      "sha256": "d951b889e10225c3673afe755ac8dc422ab6c3f3f075c7be364a50e39b55152c"
+    },
+    "src/booster_mjlab/tasks/velocity/mdp/observations.py": {
+      "bytes": 10667,
+      "sha256": "82adeb1f5fd1019ac1c1c5229d7f656ff05f09d1a858afdaab97ecc833cdedc9"
+    },
+    "src/booster_mjlab/tasks/velocity/mdp/rewards.py": {
+      "bytes": 6880,
+      "sha256": "beed618f58fee50da1bbe7c7aee7ea30cc890b9138260b7a94fe0fc21c58be05"
+    },
+    "src/booster_mjlab/tasks/velocity/mdp/velocity_command.py": {
+      "bytes": 842,
+      "sha256": "291e8df41f453c6d5c4ba82c908034b2700e18f7c452ec2278023747553ced56"
+    },
+    "src/booster_mjlab/tasks/velocity/rl/__init__.py": {
+      "bytes": 94,
+      "sha256": "30c6975395465afd36292f4ab589774754a5f537d77ba569f063a2836ffac56f"
+    },
+    "src/booster_mjlab/tasks/velocity/rl/runner.py": {
+      "bytes": 1096,
+      "sha256": "b0b15f99373b8da954a68b87e7b9710ec83b9728d6896c75fc0baa61db320bbc"
+    },
+    "src/booster_mjlab/tasks/velocity/velocity_env_cfg.py": {
+      "bytes": 19663,
+      "sha256": "3eeef69099ddb5d9649814fa38ac0a800fddff43189c3840ee941fdf4c182abf"
+    },
+    "src/booster_mjlab/terrains/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "src/booster_mjlab/terrains/contact.py": {
+      "bytes": 499,
+      "sha256": "5363107861be470ddfe53d0dc427f186fca9ec9414296da2c1991c9f7fd9a8ac"
+    },
+    "src/booster_mjlab/viewer/__init__.py": {
+      "bytes": 189,
+      "sha256": "f92a0492fbf5262fd394633deb2163647a6f2e7fa26750997bb65f3995af1ff5"
+    },
+    "src/booster_mjlab/viewer/viser_recorder.py": {
+      "bytes": 32201,
+      "sha256": "d3be4b78f570197daa6ca8b5bb16b80d31217f1c8b5e1164ccf109354b525882"
+    },
+    "uv.lock": {
+      "bytes": 418175,
+      "sha256": "eefefdd9016be0385483bbc24384271ef7c1abf37ecdf8e61b6fbca832995d70"
+    }
+  }
+}

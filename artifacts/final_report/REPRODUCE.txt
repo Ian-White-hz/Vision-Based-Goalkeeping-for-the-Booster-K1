@@ -1,0 +1,105 @@
+FINAL PROJECT REPORT — REPRODUCIBILITY AND SUBMISSION NOTES
+
+Submission files
+- Final_Project_Report.pdf: 4 pages of main text + 1 reference page; no abstract.
+  US Letter, 1-inch margins, embedded Times New Roman, 12-point body text.
+- demo.mp4: main demonstration, H.264, 1280x720, 30 FPS, silent with captions.
+- demo.webm: VP8 alternative for the local GStreamer player.
+- team_poster.pdf: archived team evidence for final aggregate results.
+- Final_Project_Report_editable.html: editable text/tables companion.
+- evidence/: copied configurations, YOLO metrics, experiment notes, demo provenance.
+The PDF references demo.mp4 as a companion file. Keep both together or upload both
+through the course submission system. No public video URL was supplied; none is
+invented in the report. A hosted URL can be added if the course requires one.
+
+Evidence scope
+The final poster, not the earlier November handoff evaluation, supplies the 44%
+aggregate, 54/4/73% height breakdown, 43/36/42% input comparison, and 44/64 rolling
+captures. These are transcribed team results, not fresh measurements in this report.
+Original per-trial final-evaluation logs and the rolling training implementation,
+checkpoint, compute budget, and exact training schedule were not available in this
+checkout. The report explicitly states these limits. No new GPU evaluation was run.
+The six selected successful CPU demo rollouts and six selected failures are not a
+replacement for the reported GPU evaluation and do not estimate a success rate.
+
+Code and model identities
+Project base: booster_mjlab, git revision 1ee3383.
+The demo/final-report-reproducible branch adds deploy tools, model exports,
+YOLO weights and the complete demo reproduction packet; see DEMO_REPRODUCTION.md.
+Upstream Humanoid-Goalkeeper reference: 976a81f.
+mjlab dependency: b517e0c489139e7fcee95702cfb2b01931264985 (pyproject.toml).
+Task: Mjlab-Goalkeeper-Source-Flat-Booster-K1.
+Baseline checkpoint (relative to repository root):
+logs/rsl_rl/k1_goalkeeper_source/2026-11-17_11-28-20_source_k1_upstream_like_cont/model_12000.pt
+Continuation parent:
+logs/rsl_rl/k1_goalkeeper_source/2026-11-16_15-50-14_source_k1_upstream_like/model_6000.pt
+YOLO: logs/yolo_ball/k1_head/weights/best.pt
+Vision fine-tuning run: 2026-11-20_10-09-13_source_k1_vision_ft/model_15000.pt
+Motion data: artifacts/goalkeeper_k1/serial_flatfoot/*.pkl
+YOLO data: artifacts/goalkeeper_k1/yolo_ball/data.yaml
+
+Training facts
+512 environments; 100 rollout steps/env/iteration; 12,000 iterations.
+PPO: 5 learning epochs, 4 minibatches, initial adaptive LR .001, gamma .99,
+lambda .95, clip .2, entropy .003; actor widths 512/256/256; 22 action outputs.
+Control period .02 s; simulation period .005 s; typical training episode 3 s.
+Model_12000 training log spans: 7.671 h + 7.901 h ~= 15.57 h. These are first-to-last
+iteration wall-time spans, not profiler-measured GPU time. Initialization and final
+save overhead are not included. Vision fine-tuning span: 4.376 h.
+The nine retained Source run spans total ~46.4 h; this is not whole-project compute.
+YOLO run: 100 epochs, batch 16, imgsz 544; final cumulative CSV time 4617.4 s.
+YOLO last-row metrics: P .9774, R .99325, mAP50 .97918, mAP50-95 .93085.
+Train: 8298 images (7973 positive); val: 622 images (593 positive).
+Environment-based split: 59 training environments / 5 validation environments.
+Motion clips: 123, 254, 194, 246, 200, 197 frames (1214 total), each at 30 FPS.
+No real-camera images were used in this detector dataset.
+
+Example commands (run at repository root with the pinned environment installed)
+# Train an independent baseline; the archived baseline was trained in two runs.
+uv run --no-sync train Mjlab-Goalkeeper-Source-Flat-Booster-K1 --gpu-ids '[0]' --env.scene.num-envs 512 --agent.max-iterations 12000 --agent.run-name report_reproduction
+
+# Re-evaluate the archived baseline per region; repeat for multiple seeds.
+uv run --no-sync python -m booster_mjlab.tasks.goalkeeper.source.diagnose_reach --checkpoint logs/rsl_rl/k1_goalkeeper_source/2026-11-17_11-28-20_source_k1_upstream_like_cont/model_12000.pt --num-envs 1200 --seed 0
+
+# Vision comparison: change --ball-input to truth/synthetic/rendered.
+# --yolo is required to use YOLO rather than the default segmentation oracle.
+uv run --no-sync python -m booster_mjlab.tasks.goalkeeper.source.vision.evaluate --checkpoint logs/rsl_rl/k1_goalkeeper_source/2026-11-17_11-28-20_source_k1_upstream_like_cont/model_12000.pt --ball-input rendered --yolo logs/yolo_ball/k1_head/weights/best.pt --num-envs 600 --seed 0
+
+# Generate synthetic detector images / fine-tune YOLO (requires ultralytics).
+uv run --no-sync python -m booster_mjlab.tasks.goalkeeper.source.vision.make_yolo_dataset --checkpoint logs/rsl_rl/k1_goalkeeper_source/2026-11-17_11-28-20_source_k1_upstream_like_cont/model_12000.pt --out artifacts/goalkeeper_k1/yolo_ball
+uv run --no-sync python -m booster_mjlab.tasks.goalkeeper.source.vision.train_yolo --data artifacts/goalkeeper_k1/yolo_ball/data.yaml --epochs 100 --batch 16
+The generation command describes the supported procedure, not a recovered original
+shell history. Existing data counts and actual saved training arguments are archived.
+
+Metric cautions
+Source reward velocity-change credit != contact != ball kept outside the goal.
+The vision/evaluate.py evaluator computes valid = crossed | ~fell, so early falls
+can affect its denominator. Preserve and report these flags in fresh evaluations.
+The raw final poster evaluation records were unavailable to audit every such case.
+Synthetic mode is geometric noisy measurement, not rendered images.
+Rendered mode uses images and depth; its default detector is a segmentation oracle.
+Rolling capture additionally requires a stable, in-bounds, two-hand hold >=2 s.
+Reported rolling outcomes: 44 captures, 13 physical failures, 7 timeouts; 63 contacts.
+
+Demo provenance
+Success clips: artifacts/presentation_success_20261208; 6 saves selected from 39 trials.
+Six-region visuals: artifacts/presentation_six_regions_20261208.
+Failure clips: artifacts/presentation_failures_20261208; actual goals in all 6 regions.
+CPU simulation uses the training scene and exported TorchScript actor; exported
+actor outputs matched the archived checkpoint on 32 random 750-D inputs (max error 0).
+Fixed 5-step startup, no domain randomization, 4-second demo rollouts, truth ball input.
+These are visualization runs, not the 3-second GPU evaluation protocol.
+Ball and robot trajectories are physical rollouts; the six goal-color panels have
+no collision. Re-rendering restores original panel colors without changing trajectories.
+Selected-success check: ball contact, no goal, outgoing ball with resolved outcome,
+max torso tilt <30 deg, root height >.35 m, and the same unblocked shot would score.
+Failure check: ball center passes x=-.5 inside |y|<.9 and .08<z<1.2 (clear goal).
+Teammate rolling footage: artifacts/poster/3bb73c249af6d929452717bd3abfa2f7.mp4.
+YOLO montage: archived val_batch0_pred.jpg, not live inference or real-camera video.
+No performance numbers are estimated from the montage.
+
+Report assembly
+build_report.py uses system Python/reportlab and local font assets.
+build_demo.py uses system Python/Pillow and ffmpeg.
+report_content.json stores the editable text and tables. The HTML is a text companion;
+the submitted PDF contains the vector workflow figure and verified pagination.

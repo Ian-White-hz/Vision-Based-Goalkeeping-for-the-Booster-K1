@@ -1,0 +1,58 @@
+digraph GoalkeeperAMP {
+  graph [rankdir=TB, bgcolor="#f5f7fb", pad=0.35, nodesep=0.65, ranksep=0.46,
+    fontname="Noto Sans CJK SC", fontsize=22, labelloc=t,
+    label="K1 Goalkeeper · 原项目 AMP 对齐版调用流程\n2026-11-04  |  两帧 History + 当前 PPO rollout + 一个联合 Adam"];
+  node [shape=box, style="rounded,filled", fillcolor=white, color="#b9c9da",
+    fontname="Noto Sans CJK SC", fontsize=12, margin="0.20,0.15", penwidth=1.2];
+  edge [color="#64748b", arrowsize=0.8, fontname="Noto Sans CJK SC", fontsize=11];
+
+  config [fillcolor="#e7edf8", label="runners/categorical_runner_cfg.py\nCategoricalAmpRunnerCfg → CategoricalAmpPpoAlgorithmCfg\n默认 D: [512,256] · Adam 参数组衰减: trunk=0.001 / head=0.1"];
+  runner [fillcolor="#e7edf8", label="runners/categorical_on_policy_runner.py\nCategoricalAmpOnPolicyRunner.__init__() / bind_amp_interfaces() / learn()\n构造六个 D 和唯一共享 normalizer；绑定 Part B 的 sampler、read_motion_ids\nalgorithms/categorical_ppo.py → CategoricalAmpPPO.configure_amp()：一个 Adam，13 个参数组"];
+  iteration [fillcolor="#e7edf8", label="runners/categorical_iteration.py\nrun_categorical_amp_iteration()\n采集 num_steps → compute_returns() → alg.update()，不再额外 update_all()"];
+  adapters [fillcolor="#fff2d8", label="训练前延迟绑定 · runners/categorical_on_policy_runner.py\nCategoricalAmpOnPolicyRunner._ensure_amp_interfaces()\n已手动绑定：复用；否则：utils/interface_loading.py → resolve_amp_callable()\n解析 factory 和 reader → factory(dataset_root=..., device=...) → bind_amp_interfaces()\n只在 learn() 前执行；构造、load、Actor 推理不创建 expert sampler"];
+  config -> runner -> adapters -> iteration;
+
+  subgraph cluster_collect {
+    label="① 每个控制 step · torch.inference_mode()";
+    color="#95b8d9"; style="rounded"; fontname="Noto Sans CJK SC"; fontsize=17;
+    c1 [label="runners/categorical_step.py\ncollect_categorical_amp_step()\nread_motion_ids(env.unwrapped) → collector.begin_step()\nPPO.act(obs) → env.step(actions)"];
+    c2 [label="modules/categorical_collector.py\nCategoricalAmpCollector.begin_step() / finish_step()\nmodules/history.py → TwoFrameAmpHistory.push()\n保存 step 前类别；生成 [q_t, q_(t+1)]，shape=(N,2,22)"];
+    c3 [label="modules/categorical_discriminator.py\nCategoricalAmpDiscriminator.predict_reward() → normalize()\nmodules/discriminator.py → Discriminator.predict_reward()\n共享统计只读 → 20 个噪声候选 → 原版截断平方奖励"];
+    c4 [label="runners/reward_mixing.py\nmix_amp_rewards()\nr_total = (1-w) × env_reward + w × AMP_reward\n不额外乘 step_dt，不重复缩放 env_reward"];
+    c5 [label="algorithms/categorical_ppo.py\nCategoricalAmpPPO.record_amp_transition()\nCategoricalAmpPPO.process_env_step() → PPO.process_env_step()\n保存混合奖励；保留 done / timeout bootstrap"];
+    c6 [fillcolor="#e0f2ee", label="RSL-RL 库：storage/rollout_storage.py\nRolloutStorage.add_transition()\n同一 TensorDict 保存 PPO 转移 + AMP 元数据\n_amp_transition (N,44) / _amp_motion_id (N,) / _amp_valid (N,)"];
+    boundary [fillcolor="#fff2d8", label="保留的移植版边界保护\ndone 行：AMP 奖励=0，AMP loss 不使用；PPO 转移仍保留\nHistory 用 reset 后的 q 更新，不跨回合拼窗口\nAMP 特征和 motion_id 不加入 Actor / Critic 输入组"];
+    c1 -> c2 -> c3 -> c4 -> c5 -> c6 -> boundary;
+  }
+
+  subgraph cluster_update {
+    label="② rollout 完成后 · 每个 PPO minibatch 联合更新";
+    color="#88b7a5"; style="rounded"; fontname="Noto Sans CJK SC"; fontsize=17;
+    u1 [label="algorithms/categorical_ppo.py\nCategoricalAmpPPO.update()\nRSL-RL → RolloutStorage.mini_batch_generator()\nPPO 数据、AMP 特征、类别、mask 使用同一打乱排列"];
+    u2 [label="algorithms/categorical_amp.py\nCategoricalAmpUpdater.compute_loss()\n剔除 invalid 行，按当前 minibatch 各类实际行数配对\nPart B：expert_sampler.sample(ids, frame_dt=env.step_dt)"];
+    u3 [label="modules/categorical_discriminator.py → normalize()\nmodules/goalkeeper_normalizer.py\nGoalkeeperAmpNormalizer.forward()\n整批 policy / expert 使用同一份更新前统计量，各归一化一次"];
+    u4 [label="algorithms/categorical_amp.py → compute_loss()\nmodules/discriminator.py → Discriminator.compute_loss()\nmodules/losses.py → LeastSquaresLoss.forward()\n各类 loss 相加：expert→+1 / policy→-1 + 0.5 × 梯度平方范数"];
+    u5 [fillcolor="#fff2d8", label="modules/categorical_discriminator.py → update_normalization()\nmodules/goalkeeper_normalizer.py → GoalkeeperAmpNormalizer.update()\n忠实保留源码：先 normalized policy，再 normalized expert\n整批 loss 已构造完、联合 backward 前更新；不在每类前更新"];
+    u6 [fillcolor="#e0f2ee", label="algorithms/categorical_ppo.py → CategoricalAmpPPO.update()\nL_total = L_PPO + Σ L_D(class)\noptimizer.zero_grad() → loss.backward()\n合并裁剪 Actor/Critic 梯度 → 一个 Adam.step()\n同一学习率同步到全部 13 组；D loss 不反传到 Actor"];
+    u7 [label="RSL-RL → RolloutStorage.clear()\n更新结束清空本轮游标，下一轮重新采集；无跨轮 Replay\nCategoricalAmpPPO.save() / load()\ncheckpoint v2：Actor、Critic、六个 D、共享统计、联合 Adam"];
+    u1 -> u2 -> u3 -> u4 -> u5 -> u6 -> u7;
+  }
+
+  iteration -> c1;
+  c6 -> u1 [constraint=false, color="#1d7d69", penwidth=2.0,
+    label="收满当前 rollout 后"];
+  {rank=same; c1; u1;}
+  {rank=same; c2; u2;}
+  {rank=same; c3; u3;}
+  {rank=same; c4; u4;}
+  {rank=same; c5; u5;}
+  {rank=same; c6; u6;}
+  {rank=same; boundary; u7;}
+
+  report [fillcolor="#e7edf8", label="③ 日志与持久化 · runners/categorical_on_policy_runner.py\nCategoricalAmpOnPolicyRunner._log_iteration()\nRSL-RL utils/logger.py → Logger.process_env_step() / log()\n逐步累积回合数据；每轮记录 PPO / AMP / 六类 D / 耗时 / 全局转移数"];
+  checkpoint [fillcolor="#e0f2ee", label="CategoricalAmpOnPolicyRunner._save_iteration_checkpoint() → save()\nCategoricalAmpPPO.save() + Runner 元信息\n临时文件写入 → os.replace() 原子替换\n每 save_interval 轮及正常结束保存 model_<已完成轮数>.pt"];
+  restore [fillcolor="#fff2d8", label="CategoricalAmpOnPolicyRunner.load() → _validate_runner_state() → alg.load()\n完整 resume：模型 + 共享统计 + Adam + 训练计数 / common counter\nwarm_start：仅 Actor/Critic，D / Adam 和训练计数重新开始\n不恢复仿真姿态/RNG；从当前观测重建 History；异常也关闭 writer"];
+  scope [fillcolor="#e7edf8", label="路径说明与实现边界\n本地路径相对于 src/booster_mjlab/amp/；标注 RSL-RL 的节点属于安装库\nPart B 的 sampler/reader 可手动绑定或由配置延迟创建，真实路径仍待 Part B 提供\n对齐本图四项 AMP 行为，不等于完整复现 HIM 估计头、区域分类和平滑辅助 loss\n尚未新增真实 AMP task 注册；真实 Part B 联调和物理训练需后续验证"];
+  boundary -> scope [style=invis];
+  u7 -> report -> checkpoint -> restore -> scope;
+}

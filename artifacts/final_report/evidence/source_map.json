@@ -1,0 +1,12 @@
+{
+  "baseline_agent.yaml": "logs/rsl_rl/k1_goalkeeper_source/2026-11-17_11-28-20_source_k1_upstream_like_cont/params/agent.yaml",
+  "baseline_env.yaml": "logs/rsl_rl/k1_goalkeeper_source/2026-11-17_11-28-20_source_k1_upstream_like_cont/params/env.yaml",
+  "yolo_args.yaml": "logs/yolo_ball/k1_head/args.yaml",
+  "yolo_results.csv": "logs/yolo_ball/k1_head/results.csv",
+  "deployment_notes.txt": "deploy/README.md",
+  "high_shot_experiments.txt": "experiments/goalkeeper/2026-11-21-k1-high-shot-reach.md",
+  "success_provenance.json": "artifacts/presentation_success_20261208/provenance.json",
+  "success_search_audit.json": "artifacts/presentation_success_20261208/search_audit.json",
+  "failure_provenance.json": "artifacts/presentation_failures_20261208/provenance.json",
+  "failure_search_audit.json": "artifacts/presentation_failures_20261208/search_audit.json"
+}
